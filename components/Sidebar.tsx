@@ -1,13 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import { Github, Linkedin, Twitter, Mail, MapPin, Code2 } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, Code2 } from "lucide-react";
 import { profile, sidebarNav, terminalHelp } from "@/data/portfolio";
 
 const iconMap = {
   github: Github,
   linkedin: Linkedin,
-  twitter: Twitter,
   email: Mail,
 };
 
